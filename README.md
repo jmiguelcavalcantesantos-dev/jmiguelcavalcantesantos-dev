@@ -1,4 +1,8 @@
-## Hi there 👋
+## 👨‍💻 Estudante de Informática para Internet na ETEC
+💻 Cursando formação profissionalizante em TI
+📚 Interessado em desenvolvimento, tecnologia e aprendizado contínuo
+🚀 Usando este espaço para compartilhar projetos e evoluir minhas habilidades
+
 
 <!--
 **jmiguelcavalcantesantos-dev/jmiguelcavalcantesantos-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
