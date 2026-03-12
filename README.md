@@ -1,6 +1,9 @@
 ## 👨‍💻 Estudante de Informática para Internet na ETEC
+
 💻 Cursando formação profissionalizante em TI
+
 📚 Interessado em desenvolvimento, tecnologia e aprendizado contínuo
+
 🚀 Usando este espaço para compartilhar projetos e evoluir minhas habilidades
 
 
